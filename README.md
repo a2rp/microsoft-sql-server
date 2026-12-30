@@ -33,38 +33,38 @@ These notes are for learners who are new to SQL Server or relational databases. 
 
 | Chapter | Topic |
 | --- | --- |
-| [01](chapters/01-introduction-installation-and-tools.md) | SQL Server, editions, installation, and tools |
-| [02](chapters/02-relational-database-and-sql-foundations.md) | Relational databases and SQL foundations |
-| [03](chapters/03-databases-schemas-and-tables.md) | Databases, schemas, and tables |
-| [04](chapters/04-selecting-data-with-select.md) | Selecting data with `SELECT` |
-| [05](chapters/05-filtering-sorting-and-paging.md) | Filtering, sorting, and paging |
-| [06](chapters/06-expressions-operators-and-built-in-functions.md) | Expressions, operators, and built-in functions |
-| [07](chapters/07-aggregate-functions-group-by-and-having.md) | Aggregates, `GROUP BY`, and `HAVING` |
-| [08](chapters/08-joins-and-relational-queries.md) | Joins and relational queries |
-| [09](chapters/09-subqueries-ctes-and-set-operations.md) | Subqueries, CTEs, and set operations |
-| [10](chapters/10-insert-update-and-delete.md) | `INSERT`, `UPDATE`, and `DELETE` |
-| [11](chapters/11-primary-keys-foreign-keys-and-constraints.md) | Keys, identity, and constraints |
-| [12](chapters/12-views-and-indexed-views.md) | Views and indexed views |
-| [13](chapters/13-stored-procedures-and-parameters.md) | Stored procedures and parameters |
-| [14](chapters/14-user-defined-functions.md) | User-defined functions |
-| [15](chapters/15-transactions-locking-and-isolation.md) | Transactions, locking, and isolation |
-| [16](chapters/16-error-handling-and-dynamic-sql.md) | Error handling and dynamic SQL |
-| [17](chapters/17-indexes-and-data-access-paths.md) | Indexes and data access paths |
-| [18](chapters/18-query-plans-and-performance-tuning.md) | Query plans and performance tuning |
-| [19](chapters/19-data-modeling-and-normalization.md) | Data modeling and normalization |
-| [20](chapters/20-json-and-xml-data.md) | JSON and XML data |
-| [21](chapters/21-logins-users-roles-and-permissions.md) | Logins, users, roles, and permissions |
-| [22](chapters/22-backup-restore-and-recovery.md) | Backup, restore, and recovery |
-| [23](chapters/23-import-export-and-bulk-data.md) | Import, export, and bulk data |
-| [24](chapters/24-sql-server-agent-and-automation.md) | SQL Server Agent and automation |
-| [25](chapters/25-monitoring-troubleshooting-and-maintenance.md) | Monitoring and maintenance |
-| [26](chapters/26-high-availability-and-disaster-recovery.md) | High availability and disaster recovery |
-| [27](chapters/27-advanced-data-features.md) | Sequences, temporal data, change tracking, and analytical features |
-| [28](chapters/28-application-integration-and-safe-queries.md) | Application integration and safe queries |
-| [29](chapters/29-database-deployment-and-version-control.md) | Deployment and database version control |
-| [30](chapters/30-capstone-inventory-and-orders-database.md) | Capstone: inventory and orders database |
-| [98](chapters/98-t-sql-reference-and-recipes.md) | T-SQL reference and practical recipes |
-| [99](chapters/99-exercises-challenges-and-answers.md) | Final exercises, challenges, and answers |
+| [01](notes/01-introduction-installation-and-tools.md) | SQL Server, editions, installation, and tools |
+| [02](notes/02-relational-database-and-sql-foundations.md) | Relational databases and SQL foundations |
+| [03](notes/03-databases-schemas-and-tables.md) | Databases, schemas, and tables |
+| [04](notes/04-selecting-data-with-select.md) | Selecting data with `SELECT` |
+| [05](notes/05-filtering-sorting-and-paging.md) | Filtering, sorting, and paging |
+| [06](notes/06-expressions-operators-and-built-in-functions.md) | Expressions, operators, and built-in functions |
+| [07](notes/07-aggregate-functions-group-by-and-having.md) | Aggregates, `GROUP BY`, and `HAVING` |
+| [08](notes/08-joins-and-relational-queries.md) | Joins and relational queries |
+| [09](notes/09-subqueries-ctes-and-set-operations.md) | Subqueries, CTEs, and set operations |
+| [10](notes/10-insert-update-and-delete.md) | `INSERT`, `UPDATE`, and `DELETE` |
+| [11](notes/11-primary-keys-foreign-keys-and-constraints.md) | Keys, identity, and constraints |
+| [12](notes/12-views-and-indexed-views.md) | Views and indexed views |
+| [13](notes/13-stored-procedures-and-parameters.md) | Stored procedures and parameters |
+| [14](notes/14-user-defined-functions.md) | User-defined functions |
+| [15](notes/15-transactions-locking-and-isolation.md) | Transactions, locking, and isolation |
+| [16](notes/16-error-handling-and-dynamic-sql.md) | Error handling and dynamic SQL |
+| [17](notes/17-indexes-and-data-access-paths.md) | Indexes and data access paths |
+| [18](notes/18-query-plans-and-performance-tuning.md) | Query plans and performance tuning |
+| [19](notes/19-data-modeling-and-normalization.md) | Data modeling and normalization |
+| [20](notes/20-json-and-xml-data.md) | JSON and XML data |
+| [21](notes/21-logins-users-roles-and-permissions.md) | Logins, users, roles, and permissions |
+| [22](notes/22-backup-restore-and-recovery.md) | Backup, restore, and recovery |
+| [23](notes/23-import-export-and-bulk-data.md) | Import, export, and bulk data |
+| [24](notes/24-sql-server-agent-and-automation.md) | SQL Server Agent and automation |
+| [25](notes/25-monitoring-troubleshooting-and-maintenance.md) | Monitoring and maintenance |
+| [26](notes/26-high-availability-and-disaster-recovery.md) | High availability and disaster recovery |
+| [27](notes/27-advanced-data-features.md) | Sequences, temporal data, change tracking, and analytical features |
+| [28](notes/28-application-integration-and-safe-queries.md) | Application integration and safe queries |
+| [29](notes/29-database-deployment-and-version-control.md) | Deployment and database version control |
+| [30](notes/30-capstone-inventory-and-orders-database.md) | Capstone: inventory and orders database |
+| [98](notes/98-t-sql-reference-and-recipes.md) | T-SQL reference and practical recipes |
+| [99](notes/99-exercises-challenges-and-answers.md) | Final exercises, challenges, and answers |
 
 ## Getting started
 
